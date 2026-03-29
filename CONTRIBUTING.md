@@ -25,7 +25,7 @@ Our mission is to provide a **security-first**, production-ready MCP server that
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/yourusername/percival-ubuntu-mcp.git
+   git clone https://github.com/bill-kopp-ai-dev/percival-ubuntu-mcp.git
    cd percival-ubuntu-mcp
    ```
 

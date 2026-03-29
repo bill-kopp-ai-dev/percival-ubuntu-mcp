@@ -12,7 +12,7 @@ Percival Ubuntu MCP Server is an evolution of the original Ubuntu MCP server, fo
 ## 📌 Project Origin
 
 This project is directly derived from **Secure Ubuntu MCP Server** (the original/base project).  
-Original project reference: `https://github.com/yourusername/secure-ubuntu-mcp` (replace with the official URL if different).  
+Original project reference: `https://github.com/bill-kopp-ai-dev/secure-ubuntu-mcp` (update this URL if your upstream source differs).  
 This fork (`percival-ubuntu-mcp`) preserves functional compatibility while adding security, observability, and Nanobot-focused improvements.
 
 ## ✅ What's Improved in This Fork
@@ -72,7 +72,7 @@ This fork (`percival-ubuntu-mcp`) preserves functional compatibility while addin
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/percival-ubuntu-mcp.git
+git clone https://github.com/bill-kopp-ai-dev/percival-ubuntu-mcp.git
 cd percival-ubuntu-mcp
 
 # Sync dependencies
